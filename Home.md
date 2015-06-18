@@ -1,1 +1,1 @@
-Welcome to the osde wiki!
+OSDE - это лёгкий клиент для сервера 1С
